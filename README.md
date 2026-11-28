@@ -62,7 +62,7 @@ I'm a **Full-Stack Developer** and **Web Designer** based in Fortaleza, Brazil. 
 
 I hold a technical degree in **Systems Development** and am currently pursuing technologist degrees in **Artificial Intelligence** and **Cybersecurity**. I also explore how **AI, automation, and Prompt Engineering** can improve development workflows.
 
-- 🔭 Working on freelance projects and collaborating on an early-stage technology company
+- 🔭 Working independently on freelance projects and building digital products
 - 🧩 Interested in full-stack development, software architecture, cybersecurity, and AI
 - 🌱 Currently learning **Astro** and **Go**
 - ⚡ Outside tech, I'm into calisthenics, Rubik's cubes, drawing, and photo/video editing
@@ -76,10 +76,10 @@ I hold a technical degree in **Systems Development** and am currently pursuing t
 ### 🚀 Freelance Developer · `2026 — Present`
 
 - Develop websites, web applications, and custom solutions from planning through implementation.
-- Work with **PHP, Laravel, Vue.js, React, Node.js, JavaScript, and MySQL**.
+- Choose and work with the best languages and tools for each project across my full-stack toolkit (**TypeScript, React, Next.js, Vue.js, Node.js, PHP, Laravel, Python, MySQL, and more**).
 - Build responsive interfaces and structure application flows and databases.
 - Focus on usability, maintainability, performance, and practical business needs.
-- Collaborate with a group of founders on an early-stage technology company.
+- Work independently end-to-end directly with clients, from discovery and architecture to deployment and maintenance.
 
 ### 💻 Full-Stack Development Intern — ITIA / UniAteneu · `2025`
 

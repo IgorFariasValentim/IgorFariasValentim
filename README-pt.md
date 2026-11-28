@@ -62,7 +62,7 @@ Sou **Desenvolvedor Full-Stack** e **Web Designer** em Fortaleza, Ceará. Gosto 
 
 Sou técnico em **Desenvolvimento de Sistemas** e atualmente curso tecnólogos em **Inteligência Artificial** e **Cibersegurança**. Também exploro como **IA, automação e Engenharia de Prompt** podem acelerar e melhorar fluxos de desenvolvimento.
 
-- 🔭 Trabalhando em projetos freelance e colaborando em uma empresa de tecnologia em estágio inicial
+- 🔭 Trabalhando de forma autônoma em projetos freelance e produtos digitais
 - 🧩 Interessado em desenvolvimento full-stack, arquitetura de software, cibersegurança e IA
 - 🌱 Atualmente aprendendo **Astro** e **Go**
 - ⚡ Fora da tecnologia, curto calistenia, cubo mágico, desenho e edição de foto/vídeo
@@ -76,10 +76,10 @@ Sou técnico em **Desenvolvimento de Sistemas** e atualmente curso tecnólogos e
 ### 🚀 Desenvolvedor Freelancer · `2026 — Atual`
 
 - Desenvolvimento de sites, aplicações web e soluções sob medida, do planejamento à entrega.
-- Trabalho com **PHP, Laravel, Vue.js, React, Node.js, JavaScript e MySQL**.
+- Utilização das linguagens e ferramentas mais adequadas para cada projeto dentro do meu repertório (**TypeScript, React, Next.js, Vue.js, Node.js, PHP, Laravel, Python, MySQL e mais**).
 - Construção de interfaces responsivas e estruturação de fluxos de aplicação e bancos de dados.
 - Foco em usabilidade, manutenibilidade, performance e necessidades práticas de negócio.
-- Colaboração com um grupo de fundadores em uma empresa de tecnologia em estágio inicial.
+- Atuação autônoma de ponta a ponta direto com clientes, do levantamento de requisitos e arquitetura ao deploy e manutenção.
 
 ### 💻 Estagiário em Desenvolvimento Full-Stack — ITIA / UniAteneu · `2025`
 
