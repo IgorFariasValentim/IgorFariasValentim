@@ -22,8 +22,7 @@
   <img src="https://img.shields.io/badge/Full--Stack%20Developer-2362ff?style=for-the-badge" alt="Full-Stack Developer" />
   <img src="https://img.shields.io/badge/Cybersecurity%20%26%20AI-1e3a8a?style=for-the-badge" alt="Cybersecurity and AI" />
   <img src="https://img.shields.io/badge/Open%20to%20Work-J%C3%BAnior%20%2F%20Trainee-16a34a?style=for-the-badge" alt="Aberto a oportunidades júnior e trainee" />
-  <img src="https://img.shields.io/badge/Fortaleza%2C%20CE-Brasil-0d1117?style=for-the-badge" alt="Fortaleza, Ceará, Brasil" />
-  <img src="https://komarev.com/ghpvc/?username=IgorFariasValentim&amp;color=2362ff&amp;style=for-the-badge&amp;label=VISITAS" alt="Visitas no Perfil" />
+  <img src="https://img.shields.io/badge/Fortaleza-BR-0d1117?style=for-the-badge" alt="Fortaleza, Brasil" />
 </p>
 
 <p align="center">
@@ -42,6 +41,7 @@
   <a href="mailto:igorfarias5999@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=IgorFariasValentim&amp;color=2362ff&amp;style=for-the-badge&amp;label=VISITAS" alt="Visitas no Perfil" />
 </p>
 
 <p align="center">
