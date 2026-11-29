@@ -259,4 +259,4 @@ Estou aberto a **projetos freelance, parcerias em produtos digitais, contribuiç
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=2362ff&amp;height=120&amp;section=footer" alt="" />
+<img width="100%" src="./footer-wave.gif" alt="" />
