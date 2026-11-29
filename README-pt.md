@@ -95,7 +95,7 @@ Sou técnico em **Desenvolvimento de Sistemas** e atualmente curso tecnólogos e
 | Tecnólogo em Cibersegurança | UNIASSELVI | Em andamento · Previsão 2028 |
 | Técnico em Desenvolvimento de Sistemas | EEEP Comendador Miguel Gurgel | Concluído |
 
-**Idiomas:** Português (Nativo) · Inglês (Intermediário, em constante evolução)
+**Idiomas:** Português (Nativo) · Inglês ([B2 Intermediário Avançado · EF SET 56/100](https://cert.efset.org/S2cC5V))
 
 ---
 

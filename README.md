@@ -95,7 +95,7 @@ I hold a technical degree in **Systems Development** and am currently pursuing t
 | Technologist in Cybersecurity | UNIASSELVI | In progress · Expected 2028 |
 | Technical Degree in Systems Development | EEEP Comendador Miguel Gurgel | Completed |
 
-**Languages:** Portuguese (Native) · English (Intermediate, continuously improving)
+**Languages:** Portuguese (Native) · English ([B2 Upper Intermediate · EF SET 56/100](https://cert.efset.org/S2cC5V))
 
 ---
 
