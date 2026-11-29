@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Full--Stack%20Developer-2362ff?style=for-the-badge" alt="Full-Stack Developer" />
   <img src="https://img.shields.io/badge/Cybersecurity%20%26%20AI-1e3a8a?style=for-the-badge" alt="Cybersecurity and AI" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Junior%20%2F%20Trainee-16a34a?style=for-the-badge" alt="Open to junior and trainee opportunities" />
+  <img src="https://img.shields.io/badge/Freelance-%26%20Products-16a34a?style=for-the-badge" alt="Freelance and Digital Products" />
   <img src="https://img.shields.io/badge/Fortaleza-BR-0d1117?style=for-the-badge" alt="Fortaleza, Brazil" />
 </p>
 
@@ -66,8 +66,6 @@ I hold a technical degree in **Systems Development** and am currently pursuing t
 - 🧩 Interested in full-stack development, software architecture, cybersecurity, and AI
 - 🌱 Currently learning **Astro** and **Go**
 - ⚡ Outside tech, I'm into calisthenics, Rubik's cubes, drawing, and photo/video editing
-
-> **🎯 Current Objective:** Looking for an opportunity as a **Junior or Trainee Full-Stack Developer**, where I can contribute to real products, sharpen my engineering skills, and grow alongside an experienced team.
 
 ---
 

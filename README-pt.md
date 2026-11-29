@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Full--Stack%20Developer-2362ff?style=for-the-badge" alt="Full-Stack Developer" />
   <img src="https://img.shields.io/badge/Cybersecurity%20%26%20AI-1e3a8a?style=for-the-badge" alt="Cybersecurity and AI" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-J%C3%BAnior%20%2F%20Trainee-16a34a?style=for-the-badge" alt="Aberto a oportunidades júnior e trainee" />
+  <img src="https://img.shields.io/badge/Freelancer-%26%20Produtos-16a34a?style=for-the-badge" alt="Freelancer e Produtos Digitais" />
   <img src="https://img.shields.io/badge/Fortaleza-BR-0d1117?style=for-the-badge" alt="Fortaleza, Brasil" />
 </p>
 
@@ -66,8 +66,6 @@ Sou técnico em **Desenvolvimento de Sistemas** e atualmente curso tecnólogos e
 - 🧩 Interessado em desenvolvimento full-stack, arquitetura de software, cibersegurança e IA
 - 🌱 Atualmente aprendendo **Astro** e **Go**
 - ⚡ Fora da tecnologia, curto calistenia, cubo mágico, desenho e edição de foto/vídeo
-
-> **🎯 Objetivo Atual:** Busco uma oportunidade como **Desenvolvedor Full-Stack Júnior ou Trainee**, para contribuir em produtos reais, evoluir minhas habilidades de engenharia e crescer junto a um time experiente.
 
 ---
 
