@@ -239,7 +239,7 @@ Sou técnico em **Desenvolvimento de Sistemas** e atualmente curso tecnólogos e
 
 <div align="center">
 
-Estou aberto a **oportunidades júnior e trainee**, projetos freelance, contribuições open-source e colaborações em desenvolvimento full-stack, design, cibersegurança e IA.
+Estou aberto a **projetos freelance, parcerias em produtos digitais, contribuições open-source e oportunidades full-stack** em desenvolvimento web, design, cibersegurança e IA.
 
 <br />
 

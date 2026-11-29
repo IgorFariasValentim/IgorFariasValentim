@@ -239,7 +239,7 @@ I hold a technical degree in **Systems Development** and am currently pursuing t
 
 <div align="center">
 
-I'm open to **junior and trainee opportunities**, freelance projects, open-source contributions, and collaborations across full-stack development, design, cybersecurity, and AI.
+I'm open to **freelance projects, digital product collaborations, open-source contributions, and full-stack opportunities** across web development, design, cybersecurity, and AI.
 
 <br />
 
